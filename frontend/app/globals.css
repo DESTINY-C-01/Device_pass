@@ -6,4 +6,6 @@
   html { scroll-behavior: smooth; }
   body { @apply bg-surface text-navy antialiased; }
   :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+  .dark { color-scheme: dark; }
+  .dark body { @apply bg-night text-slate-100; }
 }

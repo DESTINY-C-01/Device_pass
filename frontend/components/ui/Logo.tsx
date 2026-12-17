@@ -20,9 +20,9 @@ export function Logo({ dark = false }: { dark?: boolean }) {
       </span>
       <span className="leading-none">
         <span className={`block text-xl font-extrabold tracking-tight ${dark ? "text-white" : ""}`}>
-          Device<span className="text-brand">Pass</span>
+          Device<span className="text-brand dark:text-brand-light">Pass</span>
         </span>
-        <span className={`mt-1 block h-[11px] overflow-hidden text-[9px] font-semibold uppercase tracking-[0.14em] ${dark ? "text-white/50" : "text-navy/50"}`}>
+        <span className={`mt-1 block h-[11px] overflow-hidden text-[9px] font-semibold uppercase tracking-[0.14em] ${dark ? "text-white/50" : "text-navy/50 dark:text-slate-400"}`}>
           <motion.span
             className="block"
             animate={reduce ? undefined : { y: [0, 0, -11, -11, -22, -22, -33] }}

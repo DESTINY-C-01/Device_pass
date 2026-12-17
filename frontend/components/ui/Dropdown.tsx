@@ -22,7 +22,7 @@ export function Dropdown({ label, button, buttonClass, children }: DropdownProps
       <AnimatePresence>
         {open && (
           <motion.div role="menu" initial={{ opacity: 0, y: -6, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -6, scale: 0.97 }} transition={{ duration: 0.15 }}
-            className="absolute right-0 z-40 mt-2 w-72 origin-top-right rounded-2xl border border-navy/10 bg-white p-2 text-navy shadow-lift">
+            className="absolute right-0 z-40 mt-2 w-72 origin-top-right rounded-2xl border border-navy/10 dark:border-white/10 bg-white dark:bg-night-card p-2 text-navy dark:text-slate-100 shadow-lift">
             {children}
           </motion.div>
         )}

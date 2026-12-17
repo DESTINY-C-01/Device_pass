@@ -15,10 +15,10 @@ export default function NotificationsPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-3">
       <h1 className="text-2xl font-extrabold tracking-tight">Notifications</h1>
-      {items.length === 0 && <p className="text-navy/60">You're all caught up.</p>}
+      {items.length === 0 && <p className="text-navy/60 dark:text-slate-400">You're all caught up.</p>}
       {items.map((n, i) => (
         <motion.div key={n.id} initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }}>
-          <Card className="flex items-center gap-3 !p-4">{n.warn ? <AlertTriangle className="text-warning" size={18} /> : <Wrench className="text-brand" size={18} />}<span className="text-sm">{n.text}</span></Card>
+          <Card className="flex items-center gap-3 !p-4">{n.warn ? <AlertTriangle className="text-warning" size={18} /> : <Wrench className="text-brand dark:text-brand-light" size={18} />}<span className="text-sm">{n.text}</span></Card>
         </motion.div>
       ))}
     </div>

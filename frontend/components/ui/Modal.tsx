@@ -19,7 +19,7 @@ export function Modal({ open, onClose, title, children }: ModalProps) {
       {open && (
         <motion.div className="fixed inset-0 z-50 grid place-items-center bg-navy/50 p-4" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose}>
           <motion.div role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-md rounded-2xl bg-white p-6 text-navy shadow-lift"
+            className="w-full max-w-md rounded-2xl bg-white dark:bg-night-card p-6 text-navy dark:text-slate-100 shadow-lift"
             initial={{ scale: 0.94, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.94, opacity: 0 }}>
             <div className="mb-4 flex items-center justify-between">
               <h3 className="font-semibold">{title}</h3>

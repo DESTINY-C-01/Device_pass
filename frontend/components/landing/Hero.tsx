@@ -22,13 +22,13 @@ export function Hero() {
         transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div variants={stagger} initial="hidden" animate="show" className="mx-auto max-w-3xl">
-        <motion.span variants={fadeUp} className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 text-xs font-semibold text-brand">
+        <motion.span variants={fadeUp} className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft dark:bg-brand/20 px-3 py-1 text-xs font-semibold text-brand dark:text-brand-light">
           <ShieldCheck size={14} /> Digital device passport
         </motion.span>
         <motion.h1 variants={fadeUp} className="mt-5 text-4xl font-extrabold tracking-tight sm:text-6xl">
-          Every Device Has a Story. <span className="text-brand">Keep Its History Alive.</span>
+          Every Device Has a Story. <span className="text-brand dark:text-brand-light">Keep Its History Alive.</span>
         </motion.h1>
-        <motion.p variants={fadeUp} className="mx-auto mt-5 max-w-xl text-lg text-navy/60">
+        <motion.p variants={fadeUp} className="mx-auto mt-5 max-w-xl text-lg text-navy/60 dark:text-slate-400">
           Register your devices, track repairs, monitor warranties and keep every maintenance record in one secure digital passport.
         </motion.p>
         <motion.div variants={fadeUp} className="mt-8 flex justify-center gap-3">
@@ -40,7 +40,7 @@ export function Hero() {
         {floaters.map(({ Icon, cls, delay }) => (
           <motion.span
             key={cls}
-            className={`absolute grid h-20 w-20 place-items-center rounded-2xl border border-navy/5 bg-white text-brand shadow-lift ${cls}`}
+            className={`absolute grid h-20 w-20 place-items-center rounded-2xl border border-navy/5 dark:border-white/10 bg-white dark:bg-night-card text-brand dark:text-brand-light shadow-lift ${cls}`}
             animate={reduce ? undefined : { y: [0, -12, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay }}
           >

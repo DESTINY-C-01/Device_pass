@@ -6,7 +6,7 @@ type Variant = "primary" | "ghost";
 
 const styles: Record<Variant, string> = {
   primary: "bg-brand text-white shadow-card hover:shadow-lift hover:-translate-y-0.5",
-  ghost: "border border-navy/10 bg-white text-navy hover:border-brand/40 hover:-translate-y-0.5",
+  ghost: "border border-navy/10 dark:border-white/10 bg-white dark:bg-night-card text-navy dark:text-slate-100 hover:border-brand/40 hover:-translate-y-0.5",
 };
 
 const base =

@@ -36,21 +36,21 @@ export default function RegisterPage() {
             <Card className="text-center">
               <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring", delay: 0.1 }} className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-success/10 text-success"><CheckCircle2 size={30} /></motion.div>
               <h1 className="mt-4 text-2xl font-extrabold">{done.name} is registered</h1>
-              <p className="mt-1 text-sm text-navy/60">Your DevicePass ID</p>
-              <p className="mt-1 font-mono text-lg font-bold text-brand">{done.id}</p>
-              <motion.div initial={{ opacity: 0, rotate: -8, scale: 0.7 }} animate={{ opacity: 1, rotate: 0, scale: 1 }} transition={{ delay: 0.3, type: "spring" }} className="mx-auto mt-5 w-fit rounded-2xl border border-navy/10 p-4">
+              <p className="mt-1 text-sm text-navy/60 dark:text-slate-400">Your DevicePass ID</p>
+              <p className="mt-1 font-mono text-lg font-bold text-brand dark:text-brand-light">{done.id}</p>
+              <motion.div initial={{ opacity: 0, rotate: -8, scale: 0.7 }} animate={{ opacity: 1, rotate: 0, scale: 1 }} transition={{ delay: 0.3, type: "spring" }} className="mx-auto mt-5 w-fit rounded-2xl border border-navy/10 dark:border-white/10 p-4">
                 <QRCodeSVG value={`devicepass:${done.id}`} size={160} fgColor="#15152B" />
               </motion.div>
               <div className="mt-6 flex justify-center gap-3">
                 <ButtonLink href={`/dashboard/devices/${done.id}`}>View device</ButtonLink>
-                <button onClick={() => { setDone(null); setPreview(null); }} className="rounded-xl border border-navy/10 px-4 py-2.5 text-sm font-semibold active:scale-95">Register another</button>
+                <button onClick={() => { setDone(null); setPreview(null); }} className="rounded-xl border border-navy/10 dark:border-white/10 px-4 py-2.5 text-sm font-semibold active:scale-95">Register another</button>
               </div>
             </Card>
           </motion.div>
         ) : (
           <motion.form key="form" onSubmit={submit} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
             <h1 className="mb-1 text-2xl font-extrabold tracking-tight">Register a device</h1>
-            <p className="mb-5 text-sm text-navy/60">Create a DevicePass to track repairs and warranty. <Link href="/dashboard/devices" className="text-brand">View my devices</Link></p>
+            <p className="mb-5 text-sm text-navy/60 dark:text-slate-400">Create a DevicePass to track repairs and warranty. <Link href="/dashboard/devices" className="text-brand dark:text-brand-light">View my devices</Link></p>
             <Card className="grid gap-4 sm:grid-cols-2">
               <Field label="Device name"><input required name="name" className={inputCls} placeholder='MacBook Pro 14"' /></Field>
               <Field label="Category"><select name="category" className={inputCls}>{categories.map((c) => <option key={c}>{c}</option>)}</select></Field>

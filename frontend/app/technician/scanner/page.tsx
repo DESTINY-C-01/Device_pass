@@ -74,10 +74,10 @@ export default function ScannerPage() {
         </form>
         {camErr && <p role="alert" className="mt-2 text-sm text-red-600">{camErr}</p>}
       </Card>
-      {query && !device && <p className="text-sm text-navy/60">No device found for “{query}”.</p>}
+      {query && !device && <p className="text-sm text-navy/60 dark:text-slate-400">No device found for “{query}”.</p>}
       {device && (
         <Card>
-          <div className="flex items-start justify-between"><div><h2 className="font-semibold">{device.name}</h2><p className="text-sm text-navy/60">{device.brand} {device.model} · S/N {device.serial}</p><p className="text-sm text-navy/60">Warranty ends {fmtDate(device.warrantyEnds)}</p></div><StatusBadge status={device.status} /></div>
+          <div className="flex items-start justify-between"><div><h2 className="font-semibold">{device.name}</h2><p className="text-sm text-navy/60 dark:text-slate-400">{device.brand} {device.model} · S/N {device.serial}</p><p className="text-sm text-navy/60 dark:text-slate-400">Warranty ends {fmtDate(device.warrantyEnds)}</p></div><StatusBadge status={device.status} /></div>
           <div className="my-5"><Timeline events={history.map((r) => ({ id: r.id, title: r.issue, detail: repairLabel[r.status], date: r.date, done: r.status === "completed" }))} /></div>
           <PrimaryButton onClick={() => setOpen(true)}>Log maintenance</PrimaryButton>
         </Card>

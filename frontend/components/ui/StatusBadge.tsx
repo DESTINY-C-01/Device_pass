@@ -7,12 +7,12 @@ import { repairLabel } from "@/lib/utils";
 
 const device: Record<DeviceStatus, { label: string; cls: string }> = {
   active: { label: "Active", cls: "bg-success/10 text-success" },
-  "under-repair": { label: "Under repair", cls: "bg-brand/10 text-brand" },
+  "under-repair": { label: "Under repair", cls: "bg-brand/10 text-brand dark:text-brand-light" },
   "warranty-expiring": { label: "Warranty expiring", cls: "bg-warning/10 text-warning" },
 };
 const repair: Record<RepairStatus, string> = {
   requested: "bg-warning/10 text-warning",
-  "in-progress": "bg-brand/10 text-brand",
+  "in-progress": "bg-brand/10 text-brand dark:text-brand-light",
   completed: "bg-success/10 text-success",
 };
 

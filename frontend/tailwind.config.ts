@@ -8,6 +8,7 @@ const config: Config = {
         brand: { DEFAULT: "#2563EB", soft: "#EAF1FF", light: "#60A5FA" },
         navy: "#0F172A",
         surface: "#F8FAFC",
+        night: { DEFAULT: "#0B1120", card: "#111A2E" },
         success: "#16A36A",
         warning: "#F59E0B",
       },
